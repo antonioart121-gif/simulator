@@ -1,0 +1,6 @@
+{
+  "name": "Simulador de Dinastia Medieval",
+  "description": "RPG de mundo aberto e simulação medieval na Floresta Setentrional de Nthoune, com exploração em pixel art, habitantes vivos, comércio, pesca, caça e gravação local.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
